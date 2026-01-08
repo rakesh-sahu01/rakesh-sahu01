@@ -1,4 +1,7 @@
-## Hi there 👋
+# Hi, I'm Rakesh Sahu 👋
+
+🎓 BTech Student | Aspiring Software Developer
+💻 Learning Web Development & Cloud Technologies
 
 <!--
 **rakesh-sahu01/rakesh-sahu01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
